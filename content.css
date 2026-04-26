@@ -1,0 +1,70 @@
+.desling-overlay,
+.desling-overlay * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.desling-overlay {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: max-content;
+  height: max-content;
+  min-width: 160px;
+  max-width: 360px;
+  max-height: 60vh;
+  overflow: auto;
+  background: #fff;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  z-index: 2147483647;
+  color: #1d1d1d;
+  display: none;
+}
+
+.desling-overlay-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 3px 6px 3px 10px;
+  background: #0a66c2;
+  color: #fff;
+  border-top-left-radius: 6px;
+  border-top-right-radius: 6px;
+  min-height: 0;
+}
+
+.desling-overlay-title {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  line-height: 1.6;
+}
+
+.desling-overlay-close {
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 2px 4px;
+}
+.desling-overlay-close:hover { opacity: 0.8; }
+
+.desling-overlay-body {
+  padding: 8px 12px;
+  font-size: 13px;
+  line-height: 1.35;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.desling-overlay-body.desling-loading {
+  color: #666;
+  font-style: italic;
+}
